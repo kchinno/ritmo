@@ -1,0 +1,21 @@
+.{
+    .name = .ritmo,
+    .version = "0.2.0",
+    .fingerprint = 0x5db855947c3564fb,
+    .minimum_zig_version = "0.15.1",
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+    },
+    .dependencies = .{
+        .clap = .{
+            .url = "git+https://github.com/Hejsil/zig-clap?ref=0.11.0#5289e0753cd274d65344bef1c114284c633536ea",
+            .hash = "clap-0.11.0-oBajB-HnAQDPCKYzwF7rO3qDFwRcD39Q0DALlTSz5H7e",
+        },
+        .libxev = .{
+            .url = "git+https://github.com/mitchellh/libxev#d398cba9bf711fa4dd21c48bf73d25e4d8986408",
+            .hash = "libxev-0.0.0-86vtc689EwAjQWysidPm9NKkAwwUNByiE3kZTg_xu0Hp",
+        },
+    },
+}
